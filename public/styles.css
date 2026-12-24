@@ -364,7 +364,8 @@ input[type=range] { accent-color: var(--accent2); height: 4px; cursor: pointer; 
     background: rgba(14, 14, 28, .92); box-shadow: 0 -8px 50px rgba(0,0,0,.45); }
   .pb-left { grid-area: left; gap: 9px; }
   .pb-center { grid-area: center; }
-  .pb-buttons { display: none; }
+  .pb-buttons { display: contents; }
+  .pb-buttons .icon-btn { display: none; }
   #pb-play { position: absolute; right: 12px; top: 10px; grid-area: play; }
   .pb-right { display: none; }
   .pb-progress { width: 100%; padding: 0 2px; }
